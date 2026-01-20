@@ -1,0 +1,70 @@
+<form class="form-horizontal" autocomplete="off" #createProductForm="ngForm" (ngSubmit)="save()">
+    <div class="modal-header">
+        <h4 class="modal-title">
+            <span>{{ id ? 'Edit Product' : 'Create New Product' }}</span>
+        </h4>
+        <button type="button" class="close" (click)="bsModalRef.hide()" aria-label="Close">
+            <span aria-hidden="true">&times;</span>
+        </button>
+    </div>
+    <div class="modal-body">
+
+        <div class="form-group row required">
+            <label class="col-md-3 col-form-label" for="name">Name</label>
+            <div class="col-md-9">
+                <input type="text" class="form-control" name="name" id="name" required minlength="2" maxlength="32"
+                    [(ngModel)]="product.name" #nameModel="ngModel" #nameInput>
+                <abp-validation-summary [control]="nameModel" [controlEl]="nameInput"></abp-validation-summary>
+            </div>
+        </div>
+
+        <div class="form-group row required">
+            <label class="col-md-3 col-form-label" for="price">Price</label>
+            <div class="col-md-9">
+                <input type="number" class="form-control" name="price" id="price" required [(ngModel)]="product.price">
+            </div>
+        </div>
+
+        <div class="form-group row">
+            <label class="col-md-3 col-form-label" for="quantity">Quantity</label>
+            <div class="col-md-9">
+                <input type="number" class="form-control" name="quantity" id="quantity" [(ngModel)]="product.quantity">
+            </div>
+        </div>
+
+        <div class="form-group row">
+            <label class="col-md-3 col-form-label" for="releaseDate">Release Date</label>
+            <div class="col-md-9">
+                <p-calendar [(ngModel)]="releaseDateUi" name="releaseDate" dateFormat="dd.mm.yy" [showIcon]="true"
+                    [style]="{'width':'100%'}" placeholder="Select a date" appendTo="body"
+                    [baseZIndex]="10000"></p-calendar>
+            </div>
+        </div>
+
+        <div class="form-group row">
+            <label class="col-md-3 col-form-label" for="description">Description</label>
+            <div class="col-md-9">
+                <textarea class="form-control" name="description" id="description" rows="3"
+                    [(ngModel)]="product.description"></textarea>
+            </div>
+        </div>
+
+        <div class="form-group row mb-0">
+            <label class="col-md-3 col-form-label">Is Active</label>
+            <div class="col-md-9">
+                <div class="custom-control custom-checkbox">
+                    <input type="checkbox" class="custom-control-input" name="isActive" id="isActive"
+                        [(ngModel)]="product.isActive">
+                    <label class="custom-control-label" for="isActive"></label>
+                </div>
+            </div>
+        </div>
+
+    </div>
+    <div class="modal-footer">
+        <button type="button" class="btn btn-default" (click)="bsModalRef.hide()">Cancel</button>
+        <button type="submit" class="btn btn-primary" [disabled]="!createProductForm.form.valid || saving">
+            Save
+        </button>
+    </div>
+</form>

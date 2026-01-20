@@ -1,0 +1,72 @@
+[1m[33mOne or more browsers which are configured in the project's Browserslist configuration will be ignored as ES5 output is not supported by the Angular CLI.
+Ignored browsers: kaios 2.5, op_mini all[39m[22m
+- Generating browser application bundles (phase: setup)...
+[1m[33m    TypeScript compiler options "target" and "useDefineForClassFields" are set to "ES2022" and "false" respectively by the Angular CLI. To control ECMA version and features use the Browserslist configuration. For more information, see https://angular.dev/tools/cli/build#configuring-browser-compatibility
+    NOTE: You can set the "target" to "ES2022" in the project's tsconfig to remove this warning.[39m[22m
+✔ Browser application bundle generation complete.
+✔ Browser application bundle generation complete.
+[1m[33m
+Warning: D:\Abpnet\Product\9.4.2\angular\src\main.ts depends on 'moment-timezone'. CommonJS or AMD dependencies can cause optimization bailouts.
+For more info see: https://angular.dev/tools/cli/build#configuring-commonjs-dependencies
+
+Warning: D:\Abpnet\Product\9.4.2\angular\src\main.ts depends on 'moment/min/locales.min'. CommonJS or AMD dependencies can cause optimization bailouts.
+For more info see: https://angular.dev/tools/cli/build#configuring-commonjs-dependencies
+
+[39m[22m
+[1m[31m
+Error: [96msrc/app/products/products.component.html[0m:[93m104[0m:[93m37[0m - [91merror[0m[90m NG8002: [0mCan't bind to 'totalItems' since it isn't a known property of 'pagination'.
+
+[7m104[0m                         <pagination [totalItems]="totalItems"
+[7m   [0m [91m                                    ~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+  [96msrc/app/products/products.component.ts[0m:[93m14[0m:[93m16[0m
+    [7m14[0m   templateUrl: './products.component.html',
+    [7m  [0m [96m               ~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+    Error occurs in the template of component ProductsComponent.
+
+
+Error: [96msrc/app/products/products.component.html[0m:[93m107[0m:[93m37[0m - [91merror[0m[90m NG8002: [0mCan't bind to 'itemsPerPage' since it isn't a known property of 'pagination'.
+
+[7m107[0m                                     [itemsPerPage]="maxResultCount"
+[7m   [0m [91m                                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+  [96msrc/app/products/products.component.ts[0m:[93m14[0m:[93m16[0m
+    [7m14[0m   templateUrl: './products.component.html',
+    [7m  [0m [96m               ~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+    Error occurs in the template of component ProductsComponent.
+
+
+Error: [96msrc/app/products/products.component.html[0m:[93m108[0m:[93m37[0m - [91merror[0m[90m NG8002: [0mCan't bind to 'maxSize' since it isn't a known property of 'pagination'.
+
+[7m108[0m                                     [maxSize]="5"
+[7m   [0m [91m                                    ~~~~~~~~~~~~~[0m
+
+  [96msrc/app/products/products.component.ts[0m:[93m14[0m:[93m16[0m
+    [7m14[0m   templateUrl: './products.component.html',
+    [7m  [0m [96m               ~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+    Error occurs in the template of component ProductsComponent.
+
+
+Error: [96msrc/app/products/products.component.html[0m:[93m109[0m:[93m37[0m - [91merror[0m[90m NG8002: [0mCan't bind to 'boundaryLinks' since it isn't a known property of 'pagination'.
+
+[7m109[0m                                     [boundaryLinks]="true"
+[7m   [0m [91m                                    ~~~~~~~~~~~~~~~~~~~~~~[0m
+
+  [96msrc/app/products/products.component.ts[0m:[93m14[0m:[93m16[0m
+    [7m14[0m   templateUrl: './products.component.html',
+    [7m  [0m [96m               ~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+    Error occurs in the template of component ProductsComponent.
+
+
+Error: [96msrc/app/products/products.component.html[0m:[93m110[0m:[93m37[0m - [91merror[0m[90m NG8002: [0mCan't bind to 'rotate' since it isn't a known property of 'pagination'.
+
+[7m110[0m                                     [rotate]="true"
+[7m   [0m [91m                                    ~~~~~~~~~~~~~~~[0m
+
+  [96msrc/app/products/products.component.ts[0m:[93m14[0m:[93m16[0m
+    [7m14[0m   templateUrl: './products.component.html',
+    [7m  [0m [96m               ~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+    Error occurs in the template of component ProductsComponent.
+
+
+[39m[22m
